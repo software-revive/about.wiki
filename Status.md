@@ -28,7 +28,7 @@ Applications:
 | ccze-rv | C, libc | Dead | No stable release yet | Works just fine | Make a release. Currently no further development planned. Please report any bugs, suggestions and feature requests to the issue tracker. |
 | meld-rv | py2, gtk2 | Switched to gtk3 | No stable release yet | Works just fine | Port to py3 |
 | lilyterm-rv | C, gtk2 | Stalled | No stable release yet | Works just fine | Probably there will be a full-featured fork for developing a terminal emulator for SDE. |
-| fluff-rv | C++, fltk 1.3 | Dead | No stable release yet | Patched to successfully build and run at least | Modernize the sources and fix lots of bugs. |
+| fluff-rv | C++, fltk1.3 | Dead | No stable release yet | Patched to successfully build and run at least | Modernize the sources and fix lots of bugs. |
 
 ---
 
