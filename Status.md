@@ -3,6 +3,16 @@
 
 ---
 
+## Reviving Abandoned Software
+
+| Project | Language & Toolkit | Upstream | RV Releng | RV Status | Roadmap / Plans | 
+| --- | --- | --- | --- | --- | --- |
+| ccze-rv | C, libc | Dead | No stable release yet | Works just fine | Make a release. Currently no further development planned. Please report any bugs, suggestions and feature requests to the issue tracker. |
+| lilyterm-rv | C, gtk2 | Stalled | No stable release yet | Works just fine | Probably there will be a full-featured fork for developing a terminal emulator for SDE. |
+| fluff-rv | C++, fltk1.3 | Dead | No stable release yet | Patched to successfully build and run at least | Modernize the sources and fix lots of bugs. |
+
+---
+
 ## GNOME2 Revive
 
 Core libraries:
@@ -21,18 +31,17 @@ Applications:
 
 ---
 
-## Various applications
+## Supporting the Gtk2-Based Application Branches
 
 | Project | Language & Toolkit | Upstream | RV Releng | RV Status | Roadmap / Plans | 
 | --- | --- | --- | --- | --- | --- |
-| ccze-rv | C, libc | Dead | No stable release yet | Works just fine | Make a release. Currently no further development planned. Please report any bugs, suggestions and feature requests to the issue tracker. |
-| meld-rv | py2, gtk2 | Switched to gtk3 | No stable release yet | Works just fine | Port to py3 |
-| lilyterm-rv | C, gtk2 | Stalled | No stable release yet | Works just fine | Probably there will be a full-featured fork for developing a terminal emulator for SDE. |
-| fluff-rv | C++, fltk1.3 | Dead | No stable release yet | Patched to successfully build and run at least | Modernize the sources and fix lots of bugs. |
+| meld-gtk2 | py2, gtk2 | Switched to gtk3 | No stable release yet | Works just fine | Port to py3 |
+
+More to come...  *pavucontrol-gtk2, transmission-gtk2*
 
 ---
 
-## Forks that are developed as a part of SDE
+## Full featured forks that are developed as a part of SDE
 
 | Project | Language & Toolkit | Upstream | Releng | Status | Roadmap / Plans | 
 | --- | --- | --- | --- | --- | --- |
